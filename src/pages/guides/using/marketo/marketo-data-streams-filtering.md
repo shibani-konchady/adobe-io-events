@@ -1,8 +1,8 @@
-#### Filtering for a Specific Instance
+#### Filtering Events based on Data Criteria
 
-If you only want to receive a subset of events for a Marketo instance, you can use
+If you want to filter the events you receive beyond the specific event types that can be selected, you can use
 [Subscriber Defined Filtering](https://developer.adobe.com/events/docs/guides/subscriber_defined_filtering/)
-to filter within those events.
+to filter events based on their data.
 
 > Subscriber Defined Filtering is currently only supported for the Lead
 > Activity Data Stream and Marketo Observability Data Stream (MODS).
@@ -11,15 +11,13 @@ to filter within those events.
 ##### Examples
 
 ###### Filtering for specific values on a field
-For example, to filter for Munchkin IDs starting with "078"
+For example, to filter for events with the Munchkin ID "078-ABC-123" (case-insensitive match):
 
 ```json
 {
   "data.munchkinId": [
     {
-      "prefix": {
-        "equals-ignore-case": "078"
-      }
+      "equals-ignore-case": "078-ABC-123"
     }
   ]
 }
