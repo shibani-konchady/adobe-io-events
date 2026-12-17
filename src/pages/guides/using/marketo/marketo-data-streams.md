@@ -16,12 +16,12 @@ These instructions describe how to set up and get started using Adobe I/O Events
 
 ## Introduction
 
-In order to allow for additional scalability and further programmatic automation of the Marketo platform, we have introduced the Marketo Data Streams.  The data streams are available to all CET and Performance Plus customers.  There are currently five data streams:
+In order to allow for additional scalability and further programmatic automation of the Marketo platform, we have introduced the Marketo Data Streams.  Access depends on the data stream and your Marketo Engage subscription package.  There are currently five data streams:
 
-- [Lead Activity Data Stream](marketo-lead-activity-data-stream-setup.md)
-- [User Audit Data Stream](marketo-user-audit-data-stream-setup.md)
-- [Notification Data Stream (Beta)](marketo-notification-data-stream-setup.md)
-- [Observability Data Stream (Beta)](marketo-observability-data-stream-setup.md)
+- [Lead Activity Data Stream](marketo-lead-activity-data-stream-setup.md) - Available to Prime and above subscriptions (Prime, Ultimate, or Performance Tier packages).
+- [User Audit Data Stream](marketo-user-audit-data-stream-setup.md) - Available to Prime and above subscriptions (Prime, Ultimate, or Performance Tier packages).
+- [Notification Data Stream (Beta)](marketo-notification-data-stream-setup.md) - Available to subscriptions with a Performance Tier package.
+- [Observability Data Stream (Beta)](marketo-observability-data-stream-setup.md) - Available to subscriptions with a Performance Tier or CET package.
 - Metrics Data Stream (Alpha)
 
 The Lead Activity, User Audit, Notification, and Observability Data Streams are all available within Adobe I/O Events.
